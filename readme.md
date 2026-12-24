@@ -77,6 +77,13 @@ modeled full custom cat paw bottom case and top and keypads in onshape.
 
 a small firmware that displays cute pixel art of cat animation on Oled (written using AI)
 
+**quick setup:**
+
+1. hold the `BOOT` button on the XIAO RP2040 and plug it in, then flash the CircuitPython `.uf2` onto `RPI-RP2`.
+2. copy the `kmk/` folder into `CIRCUITPY/`.
+3. drop `neopixel.mpy`, `adafruit_displayio_ssd1306.mpy`, and `adafruit_display_text/` into `CIRCUITPY/lib/`.
+4. copy [`firmware/code.py`](firmware/code.py) onto `CIRCUITPY/` and it reboots ready to go.
+
 <p align="center">
   <img src="assets/images/oled-preview.png" alt="PawPad OLED preview" width="650">
 </p>
