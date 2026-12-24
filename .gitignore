@@ -1,0 +1,3 @@
+# Local KiCad settings and generated backups
+*.kicad_prl
+pcb/pawpad-backups/
